@@ -2,6 +2,8 @@
 
 An iPad picture-book app for early readers — four read-aloud stories, made to be read together.
 
+Built for my kids — optimized for their iPad screen size.
+
 **Read it:** https://jessiex95.github.io/rr-read/
 
 ## The stories
