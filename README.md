@@ -10,6 +10,12 @@ Built for my kids — optimized for their iPad screen size.
 
 Four stories at about a level-2 reading level: *Two Leaders*, *Splash Day*, *Mango's Day*, and *The Blanket Fort*.
 
+## Where the stories come from
+
+The stories and illustrations are AI-written and AI-illustrated — but the storylines are ours. My kids and I direct them, starting from their real days: school, play, the dog, blanket forts.
+
+They're written for their reading level, on purpose. The goal isn't a lesson — it's reading that feels easy and fun, and a bedtime we all end up laughing through together.
+
 ## How it works
 
 - Tap any word to hear it; tap the speaker to hear the whole page read aloud, with phrase pauses and natural pacing
